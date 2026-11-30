@@ -13,7 +13,7 @@ Tres bases SQLite, tres modelos (Regresión Logística, XGBoost y Red Neuronal c
 
 ## Estructura
 ```
-proyecto_fraude_churn_red.py   # script único (ETL + caracterización + entrenamiento + gráficas)
+pro3.py   # script único (ETL + caracterización + entrenamiento + gráficas)
 main.tex                       # reporte en LaTeX (Overleaf)
 figuras/                       # gráficas del reporte (generadas por el script)
 README.md
@@ -29,8 +29,8 @@ Python 3.10+ (probado con 3.12). `tkinter` se usa para el selector de archivos.
 
 ## Uso
 ```
-python proyecto_fraude_churn_red.py              # todas las bases
-python proyecto_fraude_churn_red.py --solo fraude   # o churn / red
+python pro3.py              # todas las bases
+python pro3.py --solo fraude   # o churn / red
 ```
 El script **busca solo** las tres bases `.db` (carpeta del script, carpeta actual, Descargas, Escritorio y Documentos; también `--carpeta RUTA`). Si alguna no aparece, abre un **selector de archivos** de selección múltiple.
 Las gráficas se **muestran en pantalla** (`plt.show`); el script no guarda imágenes.
