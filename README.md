@@ -1,6 +1,6 @@
 # Fraude financiero, abandono de clientes (churn) y estabilidad de red eléctrica
 
-Proyecto de **Dispositivos Inteligentes** (UTEQ, grupo IDGS17).  
+Proyecto de **EXTRACCIÓN DE CONOCIMIENTO EN BASES DE DATOS** (UTEQ, grupo IDGS17).  
 Alumno: Ricardo Porras Reyes · Docente: M.C.C. Emmanuel Martínez Hernández
 
 Tres bases SQLite, tres modelos (Regresión Logística, XGBoost y Red Neuronal con backpropagation) y nueve preguntas analíticas.
